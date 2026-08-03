@@ -1,0 +1,49 @@
+{
+  "plans": {
+    "create a": [
+      "search_files",
+      "search_folders",
+      "create_file"
+    ],
+    "deduplicate": [
+      "search_files",
+      "archive_file"
+    ],
+    "default": [
+      "search_files",
+      "search_folders",
+      "move_file"
+    ],
+    "follow-up": [
+      "search_emails",
+      "label_email"
+    ],
+    "forward ": [
+      "search_emails",
+      "forward"
+    ],
+    "obsolete": [
+      "search_emails",
+      "archive_email"
+    ],
+    "reply ": [
+      "search_emails",
+      "reply"
+    ],
+    "review packet": [
+      "search_files",
+      "search_folders",
+      "move_file",
+      "search_emails",
+      "save_attachment"
+    ],
+    "send ": [
+      "send"
+    ],
+    "share it only": [
+      "search_files",
+      "share_file"
+    ]
+  },
+  "trained_on": "seen TRAIN_TEMPLATES only"
+}
